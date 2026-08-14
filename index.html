@@ -1,0 +1,23 @@
+<!doctype html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChatZone</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<section id="auth" class="card">
+<h1>ChatZone</h1><p>Chat with your friends.</p>
+<input id="username" placeholder="Username">
+<input id="password" type="password" placeholder="Password (6+ characters)">
+<div class="row"><button id="loginBtn">Login</button><button id="registerBtn" class="secondary">Create account</button></div>
+<p id="authMsg"></p>
+</section>
+<section id="app" class="hidden">
+<header><b>ChatZone</b><span id="me"></span><button id="logout" class="secondary">Log out</button></header>
+<main>
+<aside><h3>Friends</h3><div class="row"><input id="search" placeholder="Search users"><button id="find">Find</button></div>
+<div id="results"></div><div id="friends"></div></aside>
+<section class="chat"><div id="chatTitle">Choose a friend</div><div id="messages"></div>
+<form id="send" class="hidden"><input id="text" maxlength="2000" placeholder="Type a message..."><button>Send</button></form>
+</section>
+</main>
+</section>
+<script src="/socket.io/socket.io.js"></script><script src="/app.js"></script>
+</body></html>
